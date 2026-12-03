@@ -1,10 +1,16 @@
-# CANNBot Contributions
+# CAKE Agent — My Contributions
 
 **Janet Chang Nok Yan · AI engineering · Agent tooling · Ascend NPU**
 
 I contributed to CAKE's collaborative kernel-evolution tooling, with work on **SIMT kernel generation** and **skill-execution tracing**. This repository documents my contribution scope and links to the public upstream project.
 
 [Public CANNBot repository](https://gitcode.com/cann/cannbot) · [CAKE plugin](https://gitcode.com/cann/cannbot/tree/master/plugins-community/collaborative-agent-kernel-evolution) · [My portfolio](https://janetcny.github.io/academic-portfolio/)
+
+## Open the CAKE agent
+
+**[View the CAKE agent plugin in CANNBot](https://gitcode.com/cann/cannbot/tree/master/plugins-community/collaborative-agent-kernel-evolution)**
+
+This is the upstream plugin containing the collaborative kernel-evolution agent. Start here for its source, README, and usage instructions.
 
 ## My contributions
 
